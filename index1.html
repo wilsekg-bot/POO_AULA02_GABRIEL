@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encapsulamento com #</title>
+    <script>
+        class Termometro{
+            #temperatura = 0;//propriedade privada
+            constructor(temperaturaInicial){
+                this.#temperatura = temperaturaInicial;
+            }
+            //Getter controlado
+            get temperatura(){
+                return `${this.#temperatura} °C `;
+            }
+            //Setter com validação
+            set temperatura(novaTemp){
+                if(novaTemp >= -273 && novaTemp<=100){
+                    this.#temperatura = novaTemp;
+                }else{
+                    console.log("temperatura inválida");
+                }
+            }
+        }
+        const termo = new Termometro(25);
+        console.log(termo.temperatura);
+        termo.temperatura = 30;
+        console.log(termo.temperatura);
+        termo.temperatura = 150;
+        console.log(termo.temperatura);
+    </script>
+</head>
+<body>
+   
+</body>
+</html>

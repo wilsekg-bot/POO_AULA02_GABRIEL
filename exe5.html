@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 5</title>
+</head>
+
+<body>
+
+    <script>
+        class Animal {
+            constructor(nome) {
+                this.nome = nome;
+            }
+
+            emitirSom() {
+                console.log("O animal emite um som.");
+            }
+        }
+
+        class Cachorro extends Animal {
+            emitirSom() {
+                console.log(`${this.nome} faz: Au Au!`);
+            }
+        }
+
+        class Gato extends Animal {
+            emitirSom() {
+                console.log(`${this.nome} faz: Miau!`);
+            }
+        }
+
+        class Passaro extends Animal {
+            emitirSom() {
+                console.log(`${this.nome} faz: Piu Piu!`);
+            }
+        }
+
+        const cachorro = new Cachorro("Rex");
+        const gato = new Gato("Mimi");
+        const passaro = new Passaro("Loro");
+
+        cachorro.emitirSom();
+        gato.emitirSom();
+        passaro.emitirSom();
+    </script>
+
+</body>
+
+</html>

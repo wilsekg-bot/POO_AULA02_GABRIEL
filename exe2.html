@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hierarquia de Veículos</title>
+</head>
+
+<body>
+
+    <script>
+        class Veiculo {
+            constructor(marca, modelo) {
+                this.marca = marca;
+                this.modelo = modelo;
+            }
+
+            ligar() {
+                console.log(`${this.marca} ${this.modelo} está ligado.`);
+            }
+        }
+
+        class Carro extends Veiculo {
+            acelerar() {
+                console.log(`${this.marca} ${this.modelo} está acelerando.`);
+            }
+        }
+
+        class Moto extends Veiculo {
+            empinar() {
+                console.log(`${this.marca} ${this.modelo} está empinando.`);
+            }
+        }
+
+        const carro = new Carro("Toyota", "Corolla");
+        carro.ligar();
+        carro.acelerar();
+
+        const moto = new Moto("Honda", "CG 160");
+        moto.ligar();
+        moto.empinar();
+    </script>
+
+</body>
+
+</html>

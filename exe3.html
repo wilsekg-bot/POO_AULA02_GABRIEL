@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classe Usuário</title>
+</head>
+
+<body>
+
+    <script>
+        class Usuario {
+
+            #email;
+            #senha;
+
+            constructor(email, senha) {
+                this.#email = email;
+                this.#senha = senha;
+            }
+
+            autenticar(email, senha) {
+                return email === this.#email && senha === this.#senha;
+            }
+        }
+
+        const usuario = new Usuario("usuario@email.com", "1234");
+
+        console.log(usuario.autenticar("usuario@email.com", "1234"));
+        console.log(usuario.autenticar("usuario@email.com", "5678"));
+    </script>
+
+</body>
+
+</html>
